@@ -2,7 +2,7 @@
 set -e
 
 GITHUB_USER="FallingSakura"
-REPO_NAME="dotfiles"
+REPO_NAME="dotsync"
 RAW_URL="https://raw.githubusercontent.com/${GITHUB_USER}/${REPO_NAME}/main"
 
 # Install dependencies
